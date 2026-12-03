@@ -18,7 +18,7 @@
      xmlns:foaf="http://xmlns.com/foaf/0.1/"
      xmlns:widoco="https://w3id.org/widoco/vocab#">
      <owl:Ontology rdf:about="https://edint.es/def/oferta-inmobiliaria">
-        <owl:versionIRI rdf:resource="https://edint.es/def/oferta-inmobiliaria/0.2.1"/>
+        <owl:versionIRI rdf:resource="https://edint.es/def/oferta-inmobiliaria/0.2.2"/>
         <owl:imports rdf:resource="https://edint.es/def/catastro#"/>
         <dcterms:creator rdf:parseType="Resource">
             <foaf:name>Daniel Doña</foaf:name>
@@ -49,11 +49,11 @@
         <rdfs:label xml:lang="en">Real Estate Listings</rdfs:label>
         <vann:preferredNamespacePrefix>edintinm</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://edint.es/def/oferta-inmobiliaria#</vann:preferredNamespaceUri>
-        <owl:versionInfo>0.2.1</owl:versionInfo>
+        <owl:versionInfo>0.2.2</owl:versionInfo>
         <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-14</dcterms:created>
-        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-05-26</dcterms:issued>
-        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-05-26</dcterms:modified>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-oferta-inmobiliaria/releases/tag/v0.2.0"/>
+        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</dcterms:issued>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</dcterms:modified>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-oferta-inmobiliaria/releases/tag/v0.2.1"/>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-oferta-inmobiliaria"/>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
         <dcterms:publisher rdf:parseType="Resource">
@@ -61,8 +61,8 @@
             <foaf:homepage rdf:resource="https://www.femp.es/"/>
             <schema:affiliation>Federación Española de Municipios y Provincias</schema:affiliation>
         </dcterms:publisher>
-        <dcterms:bibliographicCitation xml:lang="es">Ontología EDINT de Oferta Inmobiliaria Española. EDINT. Revisión: v0.2.1.</dcterms:bibliographicCitation>
-        <dcterms:bibliographicCitation xml:lang="en">EDINT Spanish Real Estate Listing Ontology. EDINT. Revision: v0.2.1.</dcterms:bibliographicCitation>
+        <dcterms:bibliographicCitation xml:lang="es">Ontología EDINT de Oferta Inmobiliaria Española. EDINT. Revisión: v0.2.2.</dcterms:bibliographicCitation>
+        <dcterms:bibliographicCitation xml:lang="en">EDINT Spanish Real Estate Listing Ontology. EDINT. Revision: v0.2.2.</dcterms:bibliographicCitation>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>
         <dcterms:abstract xml:lang="es">Ontología EDINT para modelar ofertas inmobiliarias en el contexto español, incluyendo ofertas de inmuebles (venta, alquiler, traspaso). Se integra con la ontología del Catastro Español.</dcterms:abstract>
         <dcterms:abstract xml:lang="en">EDINT ontology for modelling real estate listings in the Spanish context, including property offers (sale, rent, transfer). It integrates with the Spanish Cadastre ontology.</dcterms:abstract>

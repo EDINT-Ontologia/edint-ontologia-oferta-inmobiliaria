@@ -7,12 +7,12 @@
 @base <https://edint.es/def/oferta-inmobiliaria#> .
 
 <https://edint.es/def/oferta-inmobiliaria> rdf:type owl:Ontology ;
-                                            owl:versionIRI <https://edint.es/def/oferta-inmobiliaria/0.2.1> ;
+                                            owl:versionIRI <https://edint.es/def/oferta-inmobiliaria/0.2.2> ;
                                             owl:imports <https://edint.es/def/catastro#> ;
                                             <http://purl.org/dc/terms/abstract> "EDINT ontology for modelling real estate listings in the Spanish context, including property offers (sale, rent, transfer). It integrates with the Spanish Cadastre ontology."@en ,
                                                                                 "Ontología EDINT para modelar ofertas inmobiliarias en el contexto español, incluyendo ofertas de inmuebles (venta, alquiler, traspaso). Se integra con la ontología del Catastro Español."@es ;
-                                            <http://purl.org/dc/terms/bibliographicCitation> "EDINT Spanish Real Estate Listing Ontology. EDINT. Revision: v0.2.1."@en ,
-                                                                                             "Ontología EDINT de Oferta Inmobiliaria Española. EDINT. Revisión: v0.2.1."@es ;
+                                            <http://purl.org/dc/terms/bibliographicCitation> "EDINT Spanish Real Estate Listing Ontology. EDINT. Revision: v0.2.2."@en ,
+                                                                                             "Ontología EDINT de Oferta Inmobiliaria Española. EDINT. Revisión: v0.2.2."@es ;
                                             <http://purl.org/dc/terms/created> "2026-04-14"^^xsd:date ;
                                             <http://purl.org/dc/terms/creator> _:genid1 ,
                                                                                _:genid2 ,
@@ -21,9 +21,9 @@
                                                                                _:genid5 ;
                                             <http://purl.org/dc/terms/description> "Ontology for modeling real estate listings in the Spanish context, including property offers (sale, rent, transfer). Integrates with the Spanish Cadastre ontology."@en ,
                                                                                    "Ontología para modelar ofertas inmobiliarias en el contexto español, incluyendo ofertas de inmuebles (venta, alquiler, traspaso). Se integra con la ontología del Catastro Español."@es ;
-                                            <http://purl.org/dc/terms/issued> "2026-05-26"^^xsd:date ;
+                                            <http://purl.org/dc/terms/issued> "2026-12-03"^^xsd:date ;
                                             <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> ;
-                                            <http://purl.org/dc/terms/modified> "2026-05-26"^^xsd:date ;
+                                            <http://purl.org/dc/terms/modified> "2026-12-03"^^xsd:date ;
                                             <http://purl.org/dc/terms/publisher> _:genid6 ;
                                             <http://purl.org/dc/terms/title> "EDINT Spanish Real Estate Listing Ontology"@en ,
                                                                              "Ontología EDINT de Oferta Inmobiliaria Española"@es ;
@@ -31,8 +31,8 @@
                                             <http://purl.org/vocab/vann/preferredNamespaceUri> "https://edint.es/def/oferta-inmobiliaria#" ;
                                             rdfs:label "Oferta Inmobiliaria"@es ,
                                                        "Real Estate Listings"@en ;
-                                            owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-oferta-inmobiliaria/releases/tag/v0.2.0> ;
-                                            owl:versionInfo "0.2.1" ;
+                                            owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-oferta-inmobiliaria/releases/tag/v0.2.1> ;
+                                            owl:versionInfo "0.2.2" ;
                                             <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-oferta-inmobiliaria> ;
                                             <https://schema.org/creativeWorkStatus> "Ontology Specification"@en ;
                                             <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" ;
